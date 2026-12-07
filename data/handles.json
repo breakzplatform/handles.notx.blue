@@ -11,12 +11,12 @@
       },
       "country": "🌐",
       "status": "Active",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-07",
       "check": {
         "result": "pass",
         "consecutive_failures": 0,
-        "method": "sample_handle",
-        "summary": "gwenvines.academics.blue resolves to did:plc:h7u67kufcq3t4bhkr4sj3n2h via https (found via bluesky-search)",
+        "method": "domain_only",
+        "summary": "no sample handle found; only domain-level signals checked (domain is delegated in DNS and not parked)",
         "dns": {
           "resolves": true,
           "addresses": [
@@ -38,19 +38,10 @@
           "error": null
         },
         "parked": null,
-        "samples_tried": [
-          {
-            "handle": "gwenvines.academics.blue",
-            "source": "bluesky-search",
-            "ok": true,
-            "did": "did:plc:h7u67kufcq3t4bhkr4sj3n2h",
-            "via": "https",
-            "error": null
-          }
-        ],
-        "sample_handle": "gwenvines.academics.blue",
-        "sample_did": "did:plc:h7u67kufcq3t4bhkr4sj3n2h",
-        "sample_source": "bluesky-search"
+        "samples_tried": [],
+        "sample_handle": null,
+        "sample_did": null,
+        "sample_source": null
       }
     },
     {
@@ -63,10 +54,10 @@
       },
       "country": "🇧🇷",
       "status": "Deprecated",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-07",
       "check": {
         "result": "fail",
-        "consecutive_failures": 9,
+        "consecutive_failures": 10,
         "method": "domain_only",
         "summary": "domain does not exist in DNS (NXDOMAIN): registration lapsed or the domain was removed",
         "dns": {
@@ -92,10 +83,10 @@
       },
       "country": "🇧🇷",
       "status": "Deprecated",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-07",
       "check": {
         "result": "fail",
-        "consecutive_failures": 9,
+        "consecutive_failures": 10,
         "method": "domain_only",
         "summary": "domain does not exist in DNS (NXDOMAIN): registration lapsed or the domain was removed",
         "dns": {
@@ -121,10 +112,10 @@
       },
       "country": "🇺🇸",
       "status": "Deprecated",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-07",
       "check": {
         "result": "fail",
-        "consecutive_failures": 9,
+        "consecutive_failures": 10,
         "method": "domain_only",
         "summary": "domain does not exist in DNS (NXDOMAIN): registration lapsed or the domain was removed",
         "dns": {
@@ -147,7 +138,7 @@
       "maintainer": null,
       "country": "🌐",
       "status": "Active",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-07",
       "check": {
         "result": "pass",
         "consecutive_failures": 0,
@@ -156,7 +147,7 @@
         "dns": {
           "resolves": true,
           "addresses": [
-            "216.198.79.1",
+            "64.29.17.1",
             "64.29.17.65"
           ],
           "nameservers": [
@@ -197,7 +188,7 @@
       },
       "country": "🇧🇷",
       "status": "Active",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-07",
       "check": {
         "result": "pass",
         "consecutive_failures": 0,
@@ -249,10 +240,10 @@
       },
       "country": "🇺🇸",
       "status": "Deprecated",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-07",
       "check": {
         "result": "fail",
-        "consecutive_failures": 9,
+        "consecutive_failures": 10,
         "method": "domain_only",
         "summary": "domain does not exist in DNS (NXDOMAIN): registration lapsed or the domain was removed",
         "dns": {
@@ -278,10 +269,10 @@
       },
       "country": "🇧🇷",
       "status": "Deprecated",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-07",
       "check": {
         "result": "fail",
-        "consecutive_failures": 9,
+        "consecutive_failures": 10,
         "method": "sample_handle",
         "summary": "none of the 5 handle(s) found under the domain resolve (beyoncebrasil.beyhive.social, obxstan00.beyhive.social, beymusiclover8.beyhive.social, renascido1981.beyhive.social, yonce44.beyhive.social)",
         "dns": {
@@ -362,7 +353,7 @@
       },
       "country": "🇫🇷",
       "status": "Active",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-07",
       "check": {
         "result": "pass",
         "consecutive_failures": 0,
@@ -414,10 +405,10 @@
       },
       "country": "🇺🇸",
       "status": "Deprecated",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-07",
       "check": {
         "result": "fail",
-        "consecutive_failures": 9,
+        "consecutive_failures": 10,
         "method": "domain_only",
         "summary": "domain does not exist in DNS (NXDOMAIN): registration lapsed or the domain was removed",
         "dns": {
@@ -442,13 +433,13 @@
         "url": "https://bsky.app/profile/darn.fish"
       },
       "country": "🇺🇸",
-      "status": "Deprecated",
-      "last_checked": "2026-11-30",
+      "status": "Active",
+      "last_checked": "2026-12-07",
       "check": {
-        "result": "fail",
-        "consecutive_failures": 2,
+        "result": "pass",
+        "consecutive_failures": 0,
         "method": "sample_handle",
-        "summary": "none of the 5 handle(s) found under the domain resolve (lafilledhiver21.bsky.cool, quinzebleu.bsky.cool, rentumber.bsky.cool, 100jvta.bsky.cool, cig4rette.bsky.cool)",
+        "summary": "lafilledhiver21.bsky.cool resolves to did:plc:ntl3huaqomdv5xjzqw3y63mz via https (found via bluesky-search)",
         "dns": {
           "resolves": true,
           "addresses": [
@@ -471,47 +462,15 @@
           {
             "handle": "lafilledhiver21.bsky.cool",
             "source": "bluesky-search",
-            "ok": false,
-            "did": null,
-            "via": null,
-            "error": "handle does not resolve (no _atproto TXT record; well-known HTTP 500)"
-          },
-          {
-            "handle": "quinzebleu.bsky.cool",
-            "source": "bluesky-search",
-            "ok": false,
-            "did": null,
-            "via": null,
-            "error": "handle does not resolve (no _atproto TXT record; well-known HTTP 500)"
-          },
-          {
-            "handle": "rentumber.bsky.cool",
-            "source": "bluesky-search",
-            "ok": false,
-            "did": null,
-            "via": null,
-            "error": "handle does not resolve (no _atproto TXT record; well-known HTTP 500)"
-          },
-          {
-            "handle": "100jvta.bsky.cool",
-            "source": "bluesky-search",
-            "ok": false,
-            "did": null,
-            "via": null,
-            "error": "handle does not resolve (no _atproto TXT record; well-known HTTP 500)"
-          },
-          {
-            "handle": "cig4rette.bsky.cool",
-            "source": "bluesky-search",
-            "ok": false,
-            "did": null,
-            "via": null,
-            "error": "handle does not resolve (no _atproto TXT record; well-known HTTP 500)"
+            "ok": true,
+            "did": "did:plc:ntl3huaqomdv5xjzqw3y63mz",
+            "via": "https",
+            "error": null
           }
         ],
-        "sample_handle": null,
-        "sample_did": null,
-        "sample_source": null
+        "sample_handle": "lafilledhiver21.bsky.cool",
+        "sample_did": "did:plc:ntl3huaqomdv5xjzqw3y63mz",
+        "sample_source": "bluesky-search"
       }
     },
     {
@@ -523,13 +482,13 @@
         "url": "https://bsky.app/profile/darn.fish"
       },
       "country": "🇺🇸",
-      "status": "Deprecated",
-      "last_checked": "2026-11-30",
+      "status": "Active",
+      "last_checked": "2026-12-07",
       "check": {
-        "result": "fail",
-        "consecutive_failures": 2,
-        "method": "sample_handle",
-        "summary": "none of the 5 handle(s) found under the domain resolve (smilesdaylight.bsky.finance, haerin.bsky.finance, kaarina.bsky.finance, jaemin.bsky.finance, lituhayu.bsky.finance)",
+        "result": "pass",
+        "consecutive_failures": 0,
+        "method": "domain_only",
+        "summary": "no sample handle found; only domain-level signals checked (domain is delegated in DNS and not parked)",
         "dns": {
           "resolves": true,
           "addresses": [
@@ -548,48 +507,7 @@
           "error": null
         },
         "parked": null,
-        "samples_tried": [
-          {
-            "handle": "smilesdaylight.bsky.finance",
-            "source": "bluesky-search",
-            "ok": false,
-            "did": null,
-            "via": null,
-            "error": "handle does not resolve (no _atproto TXT record; well-known HTTP 500)"
-          },
-          {
-            "handle": "haerin.bsky.finance",
-            "source": "bluesky-search",
-            "ok": false,
-            "did": null,
-            "via": null,
-            "error": "handle does not resolve (no _atproto TXT record; well-known HTTP 500)"
-          },
-          {
-            "handle": "kaarina.bsky.finance",
-            "source": "bluesky-search",
-            "ok": false,
-            "did": null,
-            "via": null,
-            "error": "handle does not resolve (no _atproto TXT record; well-known HTTP 500)"
-          },
-          {
-            "handle": "jaemin.bsky.finance",
-            "source": "bluesky-search",
-            "ok": false,
-            "did": null,
-            "via": null,
-            "error": "handle does not resolve (no _atproto TXT record; well-known HTTP 500)"
-          },
-          {
-            "handle": "lituhayu.bsky.finance",
-            "source": "bluesky-search",
-            "ok": false,
-            "did": null,
-            "via": null,
-            "error": "handle does not resolve (no _atproto TXT record; well-known HTTP 500)"
-          }
-        ],
+        "samples_tried": [],
         "sample_handle": null,
         "sample_did": null,
         "sample_source": null
@@ -604,13 +522,13 @@
         "url": "https://bsky.app/profile/darn.fish"
       },
       "country": "🇺🇸",
-      "status": "Deprecated",
-      "last_checked": "2026-11-30",
+      "status": "Active",
+      "last_checked": "2026-12-07",
       "check": {
-        "result": "fail",
-        "consecutive_failures": 2,
-        "method": "sample_handle",
-        "summary": "none of the 5 handle(s) found under the domain resolve (scarwetwitch.bsky.fish, necco.bsky.fish, yoa.bsky.fish, nyenyo.bsky.fish, cumirebuz.bsky.fish)",
+        "result": "pass",
+        "consecutive_failures": 0,
+        "method": "domain_only",
+        "summary": "no sample handle found; only domain-level signals checked (domain is delegated in DNS and not parked)",
         "dns": {
           "resolves": true,
           "addresses": [
@@ -629,48 +547,7 @@
           "error": null
         },
         "parked": null,
-        "samples_tried": [
-          {
-            "handle": "scarwetwitch.bsky.fish",
-            "source": "bluesky-search",
-            "ok": false,
-            "did": null,
-            "via": null,
-            "error": "handle does not resolve (no _atproto TXT record; well-known HTTP 500)"
-          },
-          {
-            "handle": "necco.bsky.fish",
-            "source": "bluesky-search",
-            "ok": false,
-            "did": null,
-            "via": null,
-            "error": "handle does not resolve (no _atproto TXT record; well-known HTTP 500)"
-          },
-          {
-            "handle": "yoa.bsky.fish",
-            "source": "bluesky-search",
-            "ok": false,
-            "did": null,
-            "via": null,
-            "error": "handle does not resolve (no _atproto TXT record; well-known HTTP 500)"
-          },
-          {
-            "handle": "nyenyo.bsky.fish",
-            "source": "bluesky-search",
-            "ok": false,
-            "did": null,
-            "via": null,
-            "error": "handle does not resolve (no _atproto TXT record; well-known HTTP 500)"
-          },
-          {
-            "handle": "cumirebuz.bsky.fish",
-            "source": "bluesky-search",
-            "ok": false,
-            "did": null,
-            "via": null,
-            "error": "handle does not resolve (no _atproto TXT record; well-known HTTP 500)"
-          }
-        ],
+        "samples_tried": [],
         "sample_handle": null,
         "sample_did": null,
         "sample_source": null
@@ -685,13 +562,13 @@
         "url": "https://bsky.app/profile/darn.fish"
       },
       "country": "🇺🇸",
-      "status": "Deprecated",
-      "last_checked": "2026-11-30",
+      "status": "Active",
+      "last_checked": "2026-12-07",
       "check": {
-        "result": "fail",
-        "consecutive_failures": 2,
+        "result": "pass",
+        "consecutive_failures": 0,
         "method": "sample_handle",
-        "summary": "none of the 5 handle(s) found under the domain resolve (flyman347.bsky.lgbt, vr5.bsky.lgbt, naajen.bsky.lgbt, taehyung.bsky.lgbt, geshuyan.bsky.lgbt)",
+        "summary": "flyman347.bsky.lgbt resolves to did:plc:gyl3ux5jwv2j4up54jh3y46b via https (found via bluesky-search)",
         "dns": {
           "resolves": true,
           "addresses": [
@@ -714,47 +591,15 @@
           {
             "handle": "flyman347.bsky.lgbt",
             "source": "bluesky-search",
-            "ok": false,
-            "did": null,
-            "via": null,
-            "error": "handle does not resolve (no _atproto TXT record; well-known HTTP 500)"
-          },
-          {
-            "handle": "vr5.bsky.lgbt",
-            "source": "bluesky-search",
-            "ok": false,
-            "did": null,
-            "via": null,
-            "error": "handle does not resolve (no _atproto TXT record; well-known HTTP 500)"
-          },
-          {
-            "handle": "naajen.bsky.lgbt",
-            "source": "bluesky-search",
-            "ok": false,
-            "did": null,
-            "via": null,
-            "error": "handle does not resolve (no _atproto TXT record; well-known HTTP 500)"
-          },
-          {
-            "handle": "taehyung.bsky.lgbt",
-            "source": "bluesky-search",
-            "ok": false,
-            "did": null,
-            "via": null,
-            "error": "handle does not resolve (no _atproto TXT record; well-known HTTP 500)"
-          },
-          {
-            "handle": "geshuyan.bsky.lgbt",
-            "source": "bluesky-search",
-            "ok": false,
-            "did": null,
-            "via": null,
-            "error": "handle does not resolve (no _atproto TXT record; well-known HTTP 500)"
+            "ok": true,
+            "did": "did:plc:gyl3ux5jwv2j4up54jh3y46b",
+            "via": "https",
+            "error": null
           }
         ],
-        "sample_handle": null,
-        "sample_did": null,
-        "sample_source": null
+        "sample_handle": "flyman347.bsky.lgbt",
+        "sample_did": "did:plc:gyl3ux5jwv2j4up54jh3y46b",
+        "sample_source": "bluesky-search"
       }
     },
     {
@@ -767,7 +612,7 @@
       },
       "country": "🇲🇰",
       "status": "Active",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-07",
       "check": {
         "result": "pass",
         "consecutive_failures": 0,
@@ -818,7 +663,7 @@
       },
       "country": "🇨🇦",
       "status": "Active",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-07",
       "check": {
         "result": "pass",
         "consecutive_failures": 0,
@@ -827,8 +672,8 @@
         "dns": {
           "resolves": true,
           "addresses": [
-            "212.102.46.118",
-            "2400:52e0:1a05::1120:1"
+            "152.233.50.1",
+            "2a02:6ea0:e237::1504:1"
           ],
           "nameservers": [
             "coco.bunny.net",
@@ -868,7 +713,7 @@
       },
       "country": "🇧🇷",
       "status": "Active",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-07",
       "check": {
         "result": "pass",
         "consecutive_failures": 0,
@@ -877,8 +722,8 @@
         "dns": {
           "resolves": true,
           "addresses": [
-            "66.33.60.130",
-            "76.76.21.164"
+            "76.76.21.142",
+            "76.76.21.61"
           ],
           "nameservers": [
             "ns1.vercel-dns.com",
@@ -918,10 +763,10 @@
       },
       "country": "🇧🇷",
       "status": "Deprecated",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-07",
       "check": {
         "result": "fail",
-        "consecutive_failures": 9,
+        "consecutive_failures": 10,
         "method": "domain_only",
         "summary": "domain does not exist in DNS (NXDOMAIN): registration lapsed or the domain was removed",
         "dns": {
@@ -947,10 +792,10 @@
       },
       "country": "🇧🇷",
       "status": "Deprecated",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-07",
       "check": {
         "result": "fail",
-        "consecutive_failures": 9,
+        "consecutive_failures": 10,
         "method": "domain_only",
         "summary": "domain does not exist in DNS (NXDOMAIN): registration lapsed or the domain was removed",
         "dns": {
@@ -978,32 +823,10 @@
       "status": "Active",
       "last_checked": "2026-11-30",
       "check": {
-        "result": "pass",
+        "result": "error",
         "consecutive_failures": 0,
         "method": "domain_only",
-        "summary": "no sample handle found; only domain-level signals checked (domain is delegated in DNS and not parked)",
-        "dns": {
-          "resolves": true,
-          "addresses": [
-            "160.251.64.80"
-          ],
-          "nameservers": [
-            "dns1.onamae-expired.com",
-            "dns2.onamae-expired.com"
-          ],
-          "wildcard": true
-        },
-        "website": {
-          "url": "http://codafofo.xyz/",
-          "http_status": 403,
-          "final_url": "https://parking.onamae.com/?domain=codafofo.xyz",
-          "error": null
-        },
-        "parked": null,
-        "samples_tried": [],
-        "sample_handle": null,
-        "sample_did": null,
-        "sample_source": null
+        "summary": "check could not complete: DNS lookup failed for codafofo.xyz AAAA: DNS status 2"
       }
     },
     {
@@ -1021,7 +844,7 @@
         "result": "error",
         "consecutive_failures": 0,
         "method": "domain_only",
-        "summary": "check could not complete: DNS lookup failed for comunidade.blue A: DNS status 2"
+        "summary": "check could not complete: DNS lookup failed for comunidade.blue AAAA: DNS status 2"
       }
     },
     {
@@ -1039,7 +862,7 @@
         "result": "error",
         "consecutive_failures": 0,
         "method": "domain_only",
-        "summary": "check could not complete: DNS lookup failed for comunidade.dev.br AAAA: DNS status 2"
+        "summary": "check could not complete: DNS lookup failed for comunidade.dev.br A: DNS status 2"
       }
     },
     {
@@ -1049,7 +872,7 @@
       "maintainer": null,
       "country": "🌐",
       "status": "Active",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-07",
       "check": {
         "result": "pass",
         "consecutive_failures": 0,
@@ -1101,7 +924,7 @@
       },
       "country": "🌐",
       "status": "Active",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-07",
       "check": {
         "result": "pass",
         "consecutive_failures": 0,
@@ -1153,12 +976,12 @@
       },
       "country": "🇧🇷",
       "status": "Deprecated",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-07",
       "check": {
         "result": "fail",
-        "consecutive_failures": 9,
+        "consecutive_failures": 10,
         "method": "sample_handle",
-        "summary": "none of the 5 handle(s) found under the domain resolve (marcomini05.cronicamente.online, madame-rockstar.cronicamente.online, pesdefava.cronicamente.online, anacarolina.cronicamente.online, loloi.cronicamente.online)",
+        "summary": "none of the 1 handle(s) found under the domain resolve (marcomini05.cronicamente.online)",
         "dns": {
           "resolves": true,
           "addresses": [
@@ -1188,38 +1011,6 @@
             "did": null,
             "via": null,
             "error": "handle does not resolve (no _atproto TXT record; well-known ENOTFOUND)"
-          },
-          {
-            "handle": "madame-rockstar.cronicamente.online",
-            "source": "bluesky-search",
-            "ok": false,
-            "did": null,
-            "via": null,
-            "error": "handle does not resolve (no _atproto TXT record; well-known ENOTFOUND)"
-          },
-          {
-            "handle": "pesdefava.cronicamente.online",
-            "source": "bluesky-search",
-            "ok": false,
-            "did": null,
-            "via": null,
-            "error": "handle does not resolve (no _atproto TXT record; well-known ENOTFOUND)"
-          },
-          {
-            "handle": "anacarolina.cronicamente.online",
-            "source": "bluesky-search",
-            "ok": false,
-            "did": null,
-            "via": null,
-            "error": "handle does not resolve (no _atproto TXT record; well-known ENOTFOUND)"
-          },
-          {
-            "handle": "loloi.cronicamente.online",
-            "source": "bluesky-search",
-            "ok": false,
-            "did": null,
-            "via": null,
-            "error": "handle does not resolve (no _atproto TXT record; well-known ENOTFOUND)"
           }
         ],
         "sample_handle": null,
@@ -1234,7 +1025,7 @@
       "maintainer": null,
       "country": "🌐",
       "status": "Active",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-07",
       "check": {
         "result": "pass",
         "consecutive_failures": 0,
@@ -1243,8 +1034,8 @@
         "dns": {
           "resolves": true,
           "addresses": [
-            "216.198.79.1",
-            "216.198.79.65"
+            "64.29.17.1",
+            "64.29.17.65"
           ],
           "nameservers": [
             "ns1.vercel-dns.com",
@@ -1284,7 +1075,7 @@
       },
       "country": "🌐",
       "status": "Active",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-07",
       "check": {
         "result": "pass",
         "consecutive_failures": 0,
@@ -1336,10 +1127,10 @@
       },
       "country": "🇧🇷",
       "status": "Deprecated",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-07",
       "check": {
         "result": "fail",
-        "consecutive_failures": 9,
+        "consecutive_failures": 10,
         "method": "domain_only",
         "summary": "domain does not exist in DNS (NXDOMAIN): registration lapsed or the domain was removed",
         "dns": {
@@ -1362,7 +1153,7 @@
       "maintainer": null,
       "country": "🌐",
       "status": "Active",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-07",
       "check": {
         "result": "pass",
         "consecutive_failures": 0,
@@ -1372,7 +1163,7 @@
           "resolves": true,
           "addresses": [
             "216.198.79.1",
-            "64.29.17.65"
+            "216.198.79.65"
           ],
           "nameservers": [
             "ns1.vercel-dns.com",
@@ -1412,7 +1203,7 @@
       },
       "country": "🇺🇸",
       "status": "Active",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-07",
       "check": {
         "result": "pass",
         "consecutive_failures": 0,
@@ -1461,7 +1252,7 @@
       },
       "country": "🌐",
       "status": "Active",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-07",
       "check": {
         "result": "pass",
         "consecutive_failures": 0,
@@ -1513,7 +1304,7 @@
       },
       "country": "🇺🇸",
       "status": "Active",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-07",
       "check": {
         "result": "pass",
         "consecutive_failures": 0,
@@ -1522,8 +1313,8 @@
         "dns": {
           "resolves": true,
           "addresses": [
-            "66.33.60.130",
-            "66.33.60.35"
+            "66.33.60.66",
+            "76.76.21.61"
           ],
           "nameservers": [
             "ns1.vercel-dns.com",
@@ -1563,7 +1354,7 @@
       },
       "country": "🇺🇸",
       "status": "Active",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-07",
       "check": {
         "result": "pass",
         "consecutive_failures": 0,
@@ -1615,7 +1406,7 @@
       },
       "country": "🇺🇸",
       "status": "Active",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-07",
       "check": {
         "result": "pass",
         "consecutive_failures": 0,
@@ -1624,8 +1415,8 @@
         "dns": {
           "resolves": true,
           "addresses": [
-            "66.33.60.194",
-            "76.76.21.123"
+            "66.33.60.193",
+            "66.33.60.35"
           ],
           "nameservers": [
             "ns1.vercel-dns.com",
@@ -1665,12 +1456,12 @@
       },
       "country": "🇸🇪",
       "status": "Deprecated",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-07",
       "check": {
         "result": "fail",
-        "consecutive_failures": 9,
+        "consecutive_failures": 10,
         "method": "sample_handle",
-        "summary": "none of the 5 handle(s) found under the domain resolve (sudo.fursona.club, adleg.fursona.club, echolution.fursona.club, shinyu.fursona.club, jungkook.fursona.club)",
+        "summary": "none of the 1 handle(s) found under the domain resolve (sudo.fursona.club)",
         "dns": {
           "resolves": false,
           "addresses": [],
@@ -1695,38 +1486,6 @@
             "did": null,
             "via": null,
             "error": "handle does not resolve (no _atproto TXT record; well-known ENOTFOUND)"
-          },
-          {
-            "handle": "adleg.fursona.club",
-            "source": "bluesky-search",
-            "ok": false,
-            "did": null,
-            "via": null,
-            "error": "handle does not resolve (no _atproto TXT record; well-known ENOTFOUND)"
-          },
-          {
-            "handle": "echolution.fursona.club",
-            "source": "bluesky-search",
-            "ok": false,
-            "did": null,
-            "via": null,
-            "error": "handle does not resolve (no _atproto TXT record; well-known ENOTFOUND)"
-          },
-          {
-            "handle": "shinyu.fursona.club",
-            "source": "bluesky-search",
-            "ok": false,
-            "did": null,
-            "via": null,
-            "error": "handle does not resolve (no _atproto TXT record; well-known ENOTFOUND)"
-          },
-          {
-            "handle": "jungkook.fursona.club",
-            "source": "bluesky-search",
-            "ok": false,
-            "did": null,
-            "via": null,
-            "error": "handle does not resolve (no _atproto TXT record; well-known ENOTFOUND)"
           }
         ],
         "sample_handle": null,
@@ -1744,7 +1503,7 @@
       },
       "country": "🌐",
       "status": "Active",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-07",
       "check": {
         "result": "pass",
         "consecutive_failures": 0,
@@ -1796,10 +1555,10 @@
       },
       "country": "🇺🇸",
       "status": "Deprecated",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-07",
       "check": {
         "result": "fail",
-        "consecutive_failures": 9,
+        "consecutive_failures": 10,
         "method": "domain_only",
         "summary": "domain does not exist in DNS (NXDOMAIN): registration lapsed or the domain was removed",
         "dns": {
@@ -1825,7 +1584,7 @@
       },
       "country": "🇬🇧",
       "status": "Active",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-07",
       "check": {
         "result": "pass",
         "consecutive_failures": 0,
@@ -1834,8 +1593,8 @@
         "dns": {
           "resolves": true,
           "addresses": [
-            "216.150.1.65",
-            "216.150.16.1"
+            "216.150.1.1",
+            "216.150.1.193"
           ],
           "nameservers": [
             "ns1.vercel-dns.com",
@@ -1875,10 +1634,10 @@
       },
       "country": "🇧🇷",
       "status": "Deprecated",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-07",
       "check": {
         "result": "fail",
-        "consecutive_failures": 9,
+        "consecutive_failures": 10,
         "method": "domain_only",
         "summary": "domain does not exist in DNS (NXDOMAIN): registration lapsed or the domain was removed",
         "dns": {
@@ -1901,7 +1660,7 @@
       "maintainer": null,
       "country": "🌐",
       "status": "Active",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-07",
       "check": {
         "result": "pass",
         "consecutive_failures": 0,
@@ -1957,12 +1716,12 @@
       },
       "country": "🇧🇪",
       "status": "Active",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-07",
       "check": {
-        "result": "pass",
-        "consecutive_failures": 0,
+        "result": "fail",
+        "consecutive_failures": 1,
         "method": "sample_handle",
-        "summary": "nyuki.is-extremely.gay resolves to did:plc:j4gvjdxtvgnmj5rt35l3wflf via dns (found via bluesky-search)",
+        "summary": "none of the 5 handle(s) found under the domain resolve (cxsty21.is-extremely.gay, moonk4s00.is-extremely.gay, crf-1895.is-extremely.gay, pledis-17.is-extremely.gay, choicale.is-extremely.gay)",
         "dns": {
           "resolves": false,
           "addresses": [],
@@ -1981,17 +1740,49 @@
         "parked": null,
         "samples_tried": [
           {
-            "handle": "nyuki.is-extremely.gay",
+            "handle": "cxsty21.is-extremely.gay",
             "source": "bluesky-search",
-            "ok": true,
-            "did": "did:plc:j4gvjdxtvgnmj5rt35l3wflf",
-            "via": "dns",
-            "error": null
+            "ok": false,
+            "did": null,
+            "via": null,
+            "error": "handle does not resolve (no _atproto TXT record; well-known ENOTFOUND)"
+          },
+          {
+            "handle": "moonk4s00.is-extremely.gay",
+            "source": "bluesky-search",
+            "ok": false,
+            "did": null,
+            "via": null,
+            "error": "handle does not resolve (no _atproto TXT record; well-known ENOTFOUND)"
+          },
+          {
+            "handle": "crf-1895.is-extremely.gay",
+            "source": "bluesky-search",
+            "ok": false,
+            "did": null,
+            "via": null,
+            "error": "handle does not resolve (no _atproto TXT record; well-known ENOTFOUND)"
+          },
+          {
+            "handle": "pledis-17.is-extremely.gay",
+            "source": "bluesky-search",
+            "ok": false,
+            "did": null,
+            "via": null,
+            "error": "handle does not resolve (no _atproto TXT record; well-known ENOTFOUND)"
+          },
+          {
+            "handle": "choicale.is-extremely.gay",
+            "source": "bluesky-search",
+            "ok": false,
+            "did": null,
+            "via": null,
+            "error": "handle does not resolve (no _atproto TXT record; well-known ENOTFOUND)"
           }
         ],
-        "sample_handle": "nyuki.is-extremely.gay",
-        "sample_did": "did:plc:j4gvjdxtvgnmj5rt35l3wflf",
-        "sample_source": "bluesky-search"
+        "sample_handle": null,
+        "sample_did": null,
+        "sample_source": null
       }
     },
     {
@@ -2001,7 +1792,7 @@
       "maintainer": null,
       "country": "🇺🇸",
       "status": "Active",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-07",
       "check": {
         "result": "pass",
         "consecutive_failures": 0,
@@ -2010,7 +1801,7 @@
         "dns": {
           "resolves": true,
           "addresses": [
-            "216.150.1.129",
+            "216.150.1.1",
             "216.150.1.65"
           ],
           "nameservers": [
@@ -2048,7 +1839,7 @@
       "maintainer": null,
       "country": "🌐",
       "status": "Active",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-07",
       "check": {
         "result": "pass",
         "consecutive_failures": 0,
@@ -2057,8 +1848,8 @@
         "dns": {
           "resolves": true,
           "addresses": [
-            "216.150.1.129",
-            "216.150.16.1"
+            "216.150.16.1",
+            "216.150.16.193"
           ],
           "nameservers": [
             "ns1.vercel-dns.com",
@@ -2098,7 +1889,7 @@
       },
       "country": "🇧🇪",
       "status": "Active",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-07",
       "check": {
         "result": "pass",
         "consecutive_failures": 0,
@@ -2121,14 +1912,6 @@
         },
         "parked": null,
         "samples_tried": [
-          {
-            "handle": "b555.lesbian.cat",
-            "source": "bluesky-search",
-            "ok": false,
-            "did": null,
-            "via": null,
-            "error": "handle does not resolve (no _atproto TXT record; well-known ENOTFOUND)"
-          },
           {
             "handle": "maoraa6.lesbian.cat",
             "source": "bluesky-search",
@@ -2169,7 +1952,7 @@
       },
       "country": "🇧🇷",
       "status": "Active",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-07",
       "check": {
         "result": "pass",
         "consecutive_failures": 0,
@@ -2221,12 +2004,12 @@
       },
       "country": "🇺🇸",
       "status": "Deprecated",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-07",
       "check": {
         "result": "fail",
-        "consecutive_failures": 9,
+        "consecutive_failures": 10,
         "method": "sample_handle",
-        "summary": "none of the 5 handle(s) found under the domain resolve (2.maw.rest, utdmari.maw.rest, tynesa.maw.rest, tsaya.maw.rest, legato.maw.rest)",
+        "summary": "none of the 1 handle(s) found under the domain resolve (2.maw.rest)",
         "dns": {
           "resolves": true,
           "addresses": [
@@ -2253,38 +2036,6 @@
             "did": null,
             "via": null,
             "error": "handle does not resolve (no _atproto TXT record; well-known ERR_SSL_TLSV1_ALERT_INTERNAL_ERROR)"
-          },
-          {
-            "handle": "utdmari.maw.rest",
-            "source": "bluesky-search",
-            "ok": false,
-            "did": null,
-            "via": null,
-            "error": "handle does not resolve (no _atproto TXT record; well-known ERR_SSL_TLSV1_ALERT_INTERNAL_ERROR)"
-          },
-          {
-            "handle": "tynesa.maw.rest",
-            "source": "bluesky-search",
-            "ok": false,
-            "did": null,
-            "via": null,
-            "error": "handle does not resolve (no _atproto TXT record; well-known ERR_SSL_TLSV1_ALERT_INTERNAL_ERROR)"
-          },
-          {
-            "handle": "tsaya.maw.rest",
-            "source": "bluesky-search",
-            "ok": false,
-            "did": null,
-            "via": null,
-            "error": "handle does not resolve (no _atproto TXT record; well-known ERR_SSL_TLSV1_ALERT_INTERNAL_ERROR)"
-          },
-          {
-            "handle": "legato.maw.rest",
-            "source": "bluesky-search",
-            "ok": false,
-            "did": null,
-            "via": null,
-            "error": "handle does not resolve (no _atproto TXT record; well-known ERR_SSL_TLSV1_ALERT_INTERNAL_ERROR)"
           }
         ],
         "sample_handle": null,
@@ -2302,12 +2053,12 @@
       },
       "country": "🇺🇸",
       "status": "Active",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-07",
       "check": {
         "result": "pass",
         "consecutive_failures": 0,
-        "method": "sample_handle",
-        "summary": "soulecletica.nsfw.science resolves to did:plc:kosj6k34i6v46cg54ehsacwn via https (found via bluesky-search)",
+        "method": "domain_only",
+        "summary": "no sample handle found; only domain-level signals checked (domain is delegated in DNS and not parked)",
         "dns": {
           "resolves": true,
           "addresses": [
@@ -2329,19 +2080,10 @@
           "error": null
         },
         "parked": null,
-        "samples_tried": [
-          {
-            "handle": "soulecletica.nsfw.science",
-            "source": "bluesky-search",
-            "ok": true,
-            "did": "did:plc:kosj6k34i6v46cg54ehsacwn",
-            "via": "https",
-            "error": null
-          }
-        ],
-        "sample_handle": "soulecletica.nsfw.science",
-        "sample_did": "did:plc:kosj6k34i6v46cg54ehsacwn",
-        "sample_source": "bluesky-search"
+        "samples_tried": [],
+        "sample_handle": null,
+        "sample_did": null,
+        "sample_source": null
       }
     },
     {
@@ -2351,7 +2093,7 @@
       "maintainer": null,
       "country": "🌐",
       "status": "Active",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-07",
       "check": {
         "result": "pass",
         "consecutive_failures": 0,
@@ -2402,11 +2144,11 @@
       },
       "country": "🇺🇸",
       "status": "Deprecated",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-07",
       "check": {
         "result": "fail",
-        "consecutive_failures": 9,
-        "method": "sample_handle",
+        "consecutive_failures": 10,
+        "method": "domain_only",
         "summary": "parked or for sale: nameserver ns1.atom.com belongs to a parking or domain marketplace service",
         "dns": {
           "resolves": true,
@@ -2426,48 +2168,7 @@
           "error": null
         },
         "parked": "nameserver ns1.atom.com belongs to a parking or domain marketplace service",
-        "samples_tried": [
-          {
-            "handle": "deer.paw.rest",
-            "source": "bluesky-search",
-            "ok": false,
-            "did": null,
-            "via": null,
-            "error": "handle does not resolve (no _atproto TXT record; well-known ENOTFOUND)"
-          },
-          {
-            "handle": "woormies.paw.rest",
-            "source": "bluesky-search",
-            "ok": false,
-            "did": null,
-            "via": null,
-            "error": "handle does not resolve (no _atproto TXT record; well-known ENOTFOUND)"
-          },
-          {
-            "handle": "utdrob.paw.rest",
-            "source": "bluesky-search",
-            "ok": false,
-            "did": null,
-            "via": null,
-            "error": "handle does not resolve (no _atproto TXT record; well-known ENOTFOUND)"
-          },
-          {
-            "handle": "monoma.paw.rest",
-            "source": "bluesky-search",
-            "ok": false,
-            "did": null,
-            "via": null,
-            "error": "handle does not resolve (no _atproto TXT record; well-known ENOTFOUND)"
-          },
-          {
-            "handle": "cat.paw.rest",
-            "source": "bluesky-search",
-            "ok": false,
-            "did": null,
-            "via": null,
-            "error": "handle does not resolve (no _atproto TXT record; well-known ENOTFOUND)"
-          }
-        ],
+        "samples_tried": [],
         "sample_handle": null,
         "sample_did": null,
         "sample_source": null
@@ -2483,7 +2184,7 @@
       },
       "country": "🇧🇷",
       "status": "Active",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-07",
       "check": {
         "result": "pass",
         "consecutive_failures": 0,
@@ -2492,8 +2193,8 @@
         "dns": {
           "resolves": true,
           "addresses": [
-            "66.33.60.130",
-            "76.76.21.98"
+            "66.33.60.35",
+            "76.76.21.241"
           ],
           "nameservers": [
             "ns1.vercel-dns.com",
@@ -2532,11 +2233,11 @@
         "url": "https://bsky.app/profile/me.pharmsky.app"
       },
       "country": "🌐",
-      "status": "Active",
-      "last_checked": "2026-11-30",
+      "status": "Deprecated",
+      "last_checked": "2026-12-07",
       "check": {
         "result": "fail",
-        "consecutive_failures": 1,
+        "consecutive_failures": 2,
         "method": "sample_handle",
         "summary": "parked or for sale: nameserver ns1.lander.d.parity.domains belongs to a parking or domain marketplace service",
         "dns": {
@@ -2568,23 +2269,7 @@
             "error": "handle does not resolve (no _atproto TXT record; well-known ECONNRESET)"
           },
           {
-            "handle": "grahamstretch.pharmsky.app",
-            "source": "bluesky-search",
-            "ok": false,
-            "did": null,
-            "via": null,
-            "error": "handle does not resolve (no _atproto TXT record; well-known ECONNRESET)"
-          },
-          {
-            "handle": "danyros.pharmsky.app",
-            "source": "bluesky-search",
-            "ok": false,
-            "did": null,
-            "via": null,
-            "error": "handle does not resolve (no _atproto TXT record; well-known ECONNRESET)"
-          },
-          {
-            "handle": "nixonpharmd.pharmsky.app",
+            "handle": "pharmsky.pharmsky.app",
             "source": "bluesky-search",
             "ok": false,
             "did": null,
@@ -2593,6 +2278,22 @@
           },
           {
             "handle": "misskelseyrx.pharmsky.app",
+            "source": "bluesky-search",
+            "ok": false,
+            "did": null,
+            "via": null,
+            "error": "handle does not resolve (no _atproto TXT record; well-known ECONNRESET)"
+          },
+          {
+            "handle": "marinerdavid.pharmsky.app",
+            "source": "bluesky-search",
+            "ok": false,
+            "did": null,
+            "via": null,
+            "error": "handle does not resolve (no _atproto TXT record; well-known ECONNRESET)"
+          },
+          {
+            "handle": "rossferguson.pharmsky.app",
             "source": "bluesky-search",
             "ok": false,
             "did": null,
@@ -2615,7 +2316,7 @@
       },
       "country": "🌐",
       "status": "Active",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-07",
       "check": {
         "result": "pass",
         "consecutive_failures": 0,
@@ -2667,12 +2368,12 @@
       },
       "country": "🌐",
       "status": "Active",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-07",
       "check": {
         "result": "pass",
         "consecutive_failures": 0,
-        "method": "sample_handle",
-        "summary": "nofxxx.react-native.engineer resolves to did:plc:ed5g3kdfrc5ohxfhwiusukqh via https (found via bluesky-search)",
+        "method": "domain_only",
+        "summary": "no sample handle found; only domain-level signals checked (domain is delegated in DNS and not parked)",
         "dns": {
           "resolves": true,
           "addresses": [
@@ -2694,19 +2395,10 @@
           "error": null
         },
         "parked": null,
-        "samples_tried": [
-          {
-            "handle": "nofxxx.react-native.engineer",
-            "source": "bluesky-search",
-            "ok": true,
-            "did": "did:plc:ed5g3kdfrc5ohxfhwiusukqh",
-            "via": "https",
-            "error": null
-          }
-        ],
-        "sample_handle": "nofxxx.react-native.engineer",
-        "sample_did": "did:plc:ed5g3kdfrc5ohxfhwiusukqh",
-        "sample_source": "bluesky-search"
+        "samples_tried": [],
+        "sample_handle": null,
+        "sample_did": null,
+        "sample_source": null
       }
     },
     {
@@ -2719,7 +2411,7 @@
       },
       "country": "🌐",
       "status": "Active",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-07",
       "check": {
         "result": "pass",
         "consecutive_failures": 0,
@@ -2728,8 +2420,8 @@
         "dns": {
           "resolves": true,
           "addresses": [
-            "216.198.79.1",
-            "216.198.79.65"
+            "64.29.17.1",
+            "64.29.17.65"
           ],
           "nameservers": [
             "ns1.vercel-dns.com",
@@ -2766,10 +2458,10 @@
       "maintainer": null,
       "country": "🇬🇮",
       "status": "Deprecated",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-07",
       "check": {
         "result": "fail",
-        "consecutive_failures": 9,
+        "consecutive_failures": 10,
         "method": "domain_only",
         "summary": "domain does not exist in DNS (NXDOMAIN): registration lapsed or the domain was removed",
         "dns": {
@@ -2795,12 +2487,12 @@
       },
       "country": "🇺🇸",
       "status": "Active",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-07",
       "check": {
         "result": "pass",
         "consecutive_failures": 0,
-        "method": "sample_handle",
-        "summary": "emma.sergal.date resolves to did:plc:tn5ece5vk2lc4m46fiw5kol7 via https (found via bluesky-search)",
+        "method": "domain_only",
+        "summary": "no sample handle found; only domain-level signals checked (domain is delegated in DNS and not parked)",
         "dns": {
           "resolves": true,
           "addresses": [
@@ -2822,19 +2514,10 @@
           "error": null
         },
         "parked": null,
-        "samples_tried": [
-          {
-            "handle": "emma.sergal.date",
-            "source": "bluesky-search",
-            "ok": true,
-            "did": "did:plc:tn5ece5vk2lc4m46fiw5kol7",
-            "via": "https",
-            "error": null
-          }
-        ],
-        "sample_handle": "emma.sergal.date",
-        "sample_did": "did:plc:tn5ece5vk2lc4m46fiw5kol7",
-        "sample_source": "bluesky-search"
+        "samples_tried": [],
+        "sample_handle": null,
+        "sample_did": null,
+        "sample_source": null
       }
     },
     {
@@ -2847,12 +2530,12 @@
       },
       "country": "🇺🇸",
       "status": "Active",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-07",
       "check": {
         "result": "pass",
         "consecutive_failures": 0,
-        "method": "sample_handle",
-        "summary": "nocturnal.sergal.mom resolves to did:plc:7y26dkti6kvxtwav64ouyo42 via https (found via bluesky-search)",
+        "method": "domain_only",
+        "summary": "no sample handle found; only domain-level signals checked (domain is delegated in DNS and not parked)",
         "dns": {
           "resolves": true,
           "addresses": [
@@ -2874,19 +2557,10 @@
           "error": null
         },
         "parked": null,
-        "samples_tried": [
-          {
-            "handle": "nocturnal.sergal.mom",
-            "source": "bluesky-search",
-            "ok": true,
-            "did": "did:plc:7y26dkti6kvxtwav64ouyo42",
-            "via": "https",
-            "error": null
-          }
-        ],
-        "sample_handle": "nocturnal.sergal.mom",
-        "sample_did": "did:plc:7y26dkti6kvxtwav64ouyo42",
-        "sample_source": "bluesky-search"
+        "samples_tried": [],
+        "sample_handle": null,
+        "sample_did": null,
+        "sample_source": null
       }
     },
     {
@@ -2899,12 +2573,12 @@
       },
       "country": "🇺🇸",
       "status": "Active",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-07",
       "check": {
         "result": "pass",
         "consecutive_failures": 0,
-        "method": "sample_handle",
-        "summary": "lordmagazine.sergals.art resolves to did:plc:ofgzpaieke4mfzf63xly2ff5 via https (found via bluesky-search)",
+        "method": "domain_only",
+        "summary": "no sample handle found; only domain-level signals checked (domain is delegated in DNS and not parked)",
         "dns": {
           "resolves": true,
           "addresses": [
@@ -2926,19 +2600,10 @@
           "error": null
         },
         "parked": null,
-        "samples_tried": [
-          {
-            "handle": "lordmagazine.sergals.art",
-            "source": "bluesky-search",
-            "ok": true,
-            "did": "did:plc:ofgzpaieke4mfzf63xly2ff5",
-            "via": "https",
-            "error": null
-          }
-        ],
-        "sample_handle": "lordmagazine.sergals.art",
-        "sample_did": "did:plc:ofgzpaieke4mfzf63xly2ff5",
-        "sample_source": "bluesky-search"
+        "samples_tried": [],
+        "sample_handle": null,
+        "sample_did": null,
+        "sample_source": null
       }
     },
     {
@@ -2951,7 +2616,7 @@
       },
       "country": "🇺🇸",
       "status": "Active",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-07",
       "check": {
         "result": "pass",
         "consecutive_failures": 0,
@@ -3003,10 +2668,10 @@
       },
       "country": "🇺🇸",
       "status": "Deprecated",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-07",
       "check": {
         "result": "fail",
-        "consecutive_failures": 9,
+        "consecutive_failures": 10,
         "method": "domain_only",
         "summary": "domain does not exist in DNS (NXDOMAIN): registration lapsed or the domain was removed",
         "dns": {
@@ -3032,7 +2697,7 @@
       },
       "country": "🌐",
       "status": "Active",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-07",
       "check": {
         "result": "pass",
         "consecutive_failures": 0,
@@ -3084,7 +2749,7 @@
       },
       "country": "🌐",
       "status": "Active",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-07",
       "check": {
         "result": "pass",
         "consecutive_failures": 0,
@@ -3136,7 +2801,7 @@
       },
       "country": "🇧🇷",
       "status": "Active",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-07",
       "check": {
         "result": "pass",
         "consecutive_failures": 0,
@@ -3145,8 +2810,8 @@
         "dns": {
           "resolves": true,
           "addresses": [
-            "66.33.60.34",
-            "76.76.21.164"
+            "76.76.21.142",
+            "76.76.21.98"
           ],
           "nameservers": [
             "ns1.vercel-dns.com",
@@ -3183,7 +2848,7 @@
       "maintainer": null,
       "country": "🌐",
       "status": "Active",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-07",
       "check": {
         "result": "pass",
         "consecutive_failures": 0,
@@ -3235,12 +2900,12 @@
       },
       "country": "🇧🇪",
       "status": "Active",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-07",
       "check": {
-        "result": "pass",
-        "consecutive_failures": 0,
+        "result": "fail",
+        "consecutive_failures": 1,
         "method": "sample_handle",
-        "summary": "suguru.the-gay.cat resolves to did:plc:oii3h7sb6wg36vmpqd6pn575 via dns (found via bluesky-search)",
+        "summary": "none of the 5 handle(s) found under the domain resolve (chronick33.the-gay.cat, userofk12.the-gay.cat, emptygirl888.the-gay.cat, yuuk1k0.the-gay.cat, wltjd914.the-gay.cat)",
         "dns": {
           "resolves": false,
           "addresses": [],
@@ -3259,17 +2924,49 @@
         "parked": null,
         "samples_tried": [
           {
-            "handle": "suguru.the-gay.cat",
+            "handle": "chronick33.the-gay.cat",
             "source": "bluesky-search",
-            "ok": true,
-            "did": "did:plc:oii3h7sb6wg36vmpqd6pn575",
-            "via": "dns",
-            "error": null
+            "ok": false,
+            "did": null,
+            "via": null,
+            "error": "handle does not resolve (no _atproto TXT record; well-known ENOTFOUND)"
+          },
+          {
+            "handle": "userofk12.the-gay.cat",
+            "source": "bluesky-search",
+            "ok": false,
+            "did": null,
+            "via": null,
+            "error": "handle does not resolve (no _atproto TXT record; well-known ENOTFOUND)"
+          },
+          {
+            "handle": "emptygirl888.the-gay.cat",
+            "source": "bluesky-search",
+            "ok": false,
+            "did": null,
+            "via": null,
+            "error": "handle does not resolve (no _atproto TXT record; well-known ENOTFOUND)"
+          },
+          {
+            "handle": "yuuk1k0.the-gay.cat",
+            "source": "bluesky-search",
+            "ok": false,
+            "did": null,
+            "via": null,
+            "error": "handle does not resolve (no _atproto TXT record; well-known ENOTFOUND)"
+          },
+          {
+            "handle": "wltjd914.the-gay.cat",
+            "source": "bluesky-search",
+            "ok": false,
+            "did": null,
+            "via": null,
+            "error": "handle does not resolve (no _atproto TXT record; well-known ENOTFOUND)"
           }
         ],
-        "sample_handle": "suguru.the-gay.cat",
-        "sample_did": "did:plc:oii3h7sb6wg36vmpqd6pn575",
-        "sample_source": "bluesky-search"
+        "sample_handle": null,
+        "sample_did": null,
+        "sample_source": null
       }
     },
     {
@@ -3279,7 +2976,7 @@
       "maintainer": null,
       "country": "🌐",
       "status": "Active",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-07",
       "check": {
         "result": "pass",
         "consecutive_failures": 0,
@@ -3330,13 +3027,13 @@
         "url": "https://bsky.app/profile/darn.fish"
       },
       "country": "🇺🇸",
-      "status": "Deprecated",
-      "last_checked": "2026-11-30",
+      "status": "Active",
+      "last_checked": "2026-12-07",
       "check": {
-        "result": "fail",
-        "consecutive_failures": 2,
+        "result": "pass",
+        "consecutive_failures": 0,
         "method": "sample_handle",
-        "summary": "none of the 5 handle(s) found under the domain resolve (9i520.tired.io, 247.tired.io, 7.tired.io, 705340.tired.io, rizqimuzaki.tired.io)",
+        "summary": "9i520.tired.io resolves to did:plc:vhqyxk33spzhrydhiylb2pl7 via https (found via bluesky-search)",
         "dns": {
           "resolves": true,
           "addresses": [
@@ -3359,47 +3056,15 @@
           {
             "handle": "9i520.tired.io",
             "source": "bluesky-search",
-            "ok": false,
-            "did": null,
-            "via": null,
-            "error": "handle does not resolve (no _atproto TXT record; well-known HTTP 500)"
-          },
-          {
-            "handle": "247.tired.io",
-            "source": "bluesky-search",
-            "ok": false,
-            "did": null,
-            "via": null,
-            "error": "handle does not resolve (no _atproto TXT record; well-known HTTP 500)"
-          },
-          {
-            "handle": "7.tired.io",
-            "source": "bluesky-search",
-            "ok": false,
-            "did": null,
-            "via": null,
-            "error": "handle does not resolve (no _atproto TXT record; well-known HTTP 500)"
-          },
-          {
-            "handle": "705340.tired.io",
-            "source": "bluesky-search",
-            "ok": false,
-            "did": null,
-            "via": null,
-            "error": "handle does not resolve (no _atproto TXT record; well-known HTTP 500)"
-          },
-          {
-            "handle": "rizqimuzaki.tired.io",
-            "source": "bluesky-search",
-            "ok": false,
-            "did": null,
-            "via": null,
-            "error": "handle does not resolve (no _atproto TXT record; well-known HTTP 500)"
+            "ok": true,
+            "did": "did:plc:vhqyxk33spzhrydhiylb2pl7",
+            "via": "https",
+            "error": null
           }
         ],
-        "sample_handle": null,
-        "sample_did": null,
-        "sample_source": null
+        "sample_handle": "9i520.tired.io",
+        "sample_did": "did:plc:vhqyxk33spzhrydhiylb2pl7",
+        "sample_source": "bluesky-search"
       }
     },
     {
@@ -3411,18 +3076,18 @@
         "url": "https://bsky.app/profile/apogrifa.tripazeada.club"
       },
       "country": "🇧🇷",
-      "status": "Deprecated",
-      "last_checked": "2026-11-30",
+      "status": "Active",
+      "last_checked": "2026-12-07",
       "check": {
-        "result": "fail",
-        "consecutive_failures": 2,
+        "result": "pass",
+        "consecutive_failures": 0,
         "method": "sample_handle",
-        "summary": "none of the 5 handle(s) found under the domain resolve (apogrifa.tripazeada.club, mariaa034.tripazeada.club, fakeroy17.tripazeada.club, lkyxx7.tripazeada.club, ketlynzinha7.tripazeada.club)",
+        "summary": "mariaa034.tripazeada.club resolves to did:plc:u6bgor2mpcmzwfjnmklfl7xu via https (found via bluesky-search)",
         "dns": {
           "resolves": true,
           "addresses": [
-            "216.198.79.1",
-            "64.29.17.65"
+            "216.198.79.65",
+            "64.29.17.1"
           ],
           "nameservers": [
             "ns1.vercel-dns.com",
@@ -3442,46 +3107,22 @@
             "handle": "apogrifa.tripazeada.club",
             "source": "maintainer",
             "ok": false,
-            "did": null,
-            "via": null,
-            "error": "handle does not resolve (no _atproto TXT record; well-known HTTP 500)"
+            "did": "did:plc:4erpwxsletfocei46lc2vbmo",
+            "via": "https",
+            "error": "DID document does not claim this handle"
           },
           {
             "handle": "mariaa034.tripazeada.club",
             "source": "bluesky-search",
-            "ok": false,
-            "did": null,
-            "via": null,
-            "error": "handle does not resolve (no _atproto TXT record; well-known HTTP 500)"
-          },
-          {
-            "handle": "fakeroy17.tripazeada.club",
-            "source": "bluesky-search",
-            "ok": false,
-            "did": null,
-            "via": null,
-            "error": "handle does not resolve (no _atproto TXT record; well-known HTTP 500)"
-          },
-          {
-            "handle": "lkyxx7.tripazeada.club",
-            "source": "bluesky-search",
-            "ok": false,
-            "did": null,
-            "via": null,
-            "error": "handle does not resolve (no _atproto TXT record; well-known HTTP 500)"
-          },
-          {
-            "handle": "ketlynzinha7.tripazeada.club",
-            "source": "bluesky-search",
-            "ok": false,
-            "did": null,
-            "via": null,
-            "error": "handle does not resolve (no _atproto TXT record; well-known HTTP 500)"
+            "ok": true,
+            "did": "did:plc:u6bgor2mpcmzwfjnmklfl7xu",
+            "via": "https",
+            "error": null
           }
         ],
-        "sample_handle": null,
-        "sample_did": null,
-        "sample_source": null
+        "sample_handle": "mariaa034.tripazeada.club",
+        "sample_did": "did:plc:u6bgor2mpcmzwfjnmklfl7xu",
+        "sample_source": "bluesky-search"
       }
     },
     {
@@ -3494,10 +3135,10 @@
       },
       "country": "🇧🇷",
       "status": "Deprecated",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-07",
       "check": {
         "result": "fail",
-        "consecutive_failures": 9,
+        "consecutive_failures": 10,
         "method": "domain_only",
         "summary": "domain does not exist in DNS (NXDOMAIN): registration lapsed or the domain was removed",
         "dns": {
@@ -3522,13 +3163,13 @@
         "url": "https://bsky.app/profile/darn.fish"
       },
       "country": "🇺🇸",
-      "status": "Deprecated",
-      "last_checked": "2026-11-30",
+      "status": "Active",
+      "last_checked": "2026-12-07",
       "check": {
-        "result": "fail",
-        "consecutive_failures": 2,
-        "method": "sample_handle",
-        "summary": "none of the 5 handle(s) found under the domain resolve (isma.vibes.cool, delluna.vibes.cool, nad.vibes.cool, vante.vibes.cool, eltantrum.vibes.cool)",
+        "result": "pass",
+        "consecutive_failures": 0,
+        "method": "domain_only",
+        "summary": "no sample handle found; only domain-level signals checked (domain is delegated in DNS and not parked)",
         "dns": {
           "resolves": true,
           "addresses": [
@@ -3547,48 +3188,7 @@
           "error": null
         },
         "parked": null,
-        "samples_tried": [
-          {
-            "handle": "isma.vibes.cool",
-            "source": "bluesky-search",
-            "ok": false,
-            "did": null,
-            "via": null,
-            "error": "handle does not resolve (no _atproto TXT record; well-known HTTP 500)"
-          },
-          {
-            "handle": "delluna.vibes.cool",
-            "source": "bluesky-search",
-            "ok": false,
-            "did": null,
-            "via": null,
-            "error": "handle does not resolve (no _atproto TXT record; well-known HTTP 500)"
-          },
-          {
-            "handle": "nad.vibes.cool",
-            "source": "bluesky-search",
-            "ok": false,
-            "did": null,
-            "via": null,
-            "error": "handle does not resolve (no _atproto TXT record; well-known HTTP 500)"
-          },
-          {
-            "handle": "vante.vibes.cool",
-            "source": "bluesky-search",
-            "ok": false,
-            "did": null,
-            "via": null,
-            "error": "handle does not resolve (no _atproto TXT record; well-known HTTP 500)"
-          },
-          {
-            "handle": "eltantrum.vibes.cool",
-            "source": "bluesky-search",
-            "ok": false,
-            "did": null,
-            "via": null,
-            "error": "handle does not resolve (no _atproto TXT record; well-known HTTP 500)"
-          }
-        ],
+        "samples_tried": [],
         "sample_handle": null,
         "sample_did": null,
         "sample_source": null
@@ -3604,10 +3204,10 @@
       },
       "country": "🇺🇸",
       "status": "Deprecated",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-07",
       "check": {
         "result": "fail",
-        "consecutive_failures": 9,
+        "consecutive_failures": 10,
         "method": "domain_only",
         "summary": "domain does not exist in DNS (NXDOMAIN): registration lapsed or the domain was removed",
         "dns": {
@@ -3633,7 +3233,7 @@
       },
       "country": "🌐",
       "status": "Active",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-07",
       "check": {
         "result": "pass",
         "consecutive_failures": 0,
@@ -3642,8 +3242,8 @@
         "dns": {
           "resolves": true,
           "addresses": [
-            "216.150.1.193",
-            "216.150.16.193"
+            "216.150.1.65",
+            "216.150.16.1"
           ],
           "nameservers": [
             "ns1.vercel-dns.com",
@@ -3683,17 +3283,17 @@
       },
       "country": "🇧🇪",
       "status": "Deprecated",
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-07",
       "check": {
         "result": "fail",
-        "consecutive_failures": 9,
+        "consecutive_failures": 10,
         "method": "sample_handle",
         "summary": "none of the 5 handle(s) found under the domain resolve (gustabunny1.woke.cat, yuutaa1026.woke.cat, twok1.woke.cat, pepiux1.woke.cat, kuroken127.woke.cat)",
         "dns": {
           "resolves": true,
           "addresses": [
-            "216.150.1.129",
-            "216.150.16.193"
+            "216.150.1.1",
+            "216.150.16.1"
           ],
           "nameservers": [
             "ns1.vercel-dns.com",
